@@ -1,23 +1,23 @@
 # **Installing and managing guRoo**
 
 ## How to install guRoo
-This toolbar requires pyRevit to run in Revit, so you will need to install that first. Ehsan keeps the installers and related files for pyRevit over on his github here: https://github.com/eirannejad/pyRevit
+Refer to the main page for two installation options (CLI or manual).
 
-Once you have installed pyRevit, open Revit and open the Settings in pyRevit (found on the first panel, by expanding the menu). In this panel, you will need to add the guRoo toolbar folder (one level above the .extension sub-folder). Once you have done this you will need to reload the toolbar for it to take effect. It should look like the below before you do (except for where you choose to store guRoo).
-
-Note that guRoo and any other toolbar you have installed in this way will automatically load in any version of pyRevit you have installed for Revit. So if you add the toolbar in Revit 2020 but have 2021 installed for example, you will also have the toolbar available the next time you open 2021.
-
-
-## Managing multiple users
-guRoo can be set up to support a company as well as an individual due to the way pyRevit can handle custom toolbars, which is great! It's actually one of the best parts about using custom toolbars in place of add-ins which require separate installation in my opinion.
+Custom extensions for pyRevit can be set up at a server level versus locally as well due to the way pyRevit can handle custom toolbars, which is great! It's actually one of the best parts about using custom toolbars in place of add-ins assuming your server speed is decent. Note that if your server speed is not great, opening Revit may be quite slow versus keeping toolbars locally on machines.
 
 You will need to install pyRevit on user machines either manually or using various power tools/IT solutions. You can automate the pointing of custom extensions like pyRevit by editing the ini file located in AppData > pyRevit (pyRevit_config.ini).
 
 pyRevit's extension line will typically look as follows:
 _userextensions = ["your package path"]_
 
-It is recommended that you have users point to a common path of guRoo on a server if possible so that if you update the toolbar in future they do not need to make a copy for their local machine. Note that the user settings for guRoo are written to the users pyRevit folder in their Roaming appdata folder.
 
+# **Current state**
+
+Guru currently looks like this:
+
+![guRoo tools](https://user-images.githubusercontent.com/58870499/228244114-8e0cbd1b-5902-4970-8ae0-2c20f2b12549.PNG)
+
+More tools are planned for addition in future, including some to directly tie into our template and content systems.
 
 # **Using the pouch**
 
